@@ -1,0 +1,20 @@
+name: infaris_monitoring_flutter_example
+description: Example app for infaris_monitoring_flutter.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  infaris_monitoring_flutter:
+    path: ..
+
+dependency_overrides:
+  infaris_monitoring:
+    path: ../../dart
+
+flutter:
+  uses-material-design: true
