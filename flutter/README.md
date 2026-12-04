@@ -8,10 +8,22 @@ device model, and Guard computes crash-free sessions and users per release.
 It builds on [`infaris_monitoring`](../dart) (pure Dart), which holds the
 queue, offline buffer, retry and sampling.
 
+Full guide: [Monitor a Flutter app](https://docs.infaris.com/en/pulseguard/app-monitoring-flutter)
+on docs.infaris.com.
+
 ## Install
 
-```bash
-flutter pub add infaris_monitoring_flutter
+The package is not on pub.dev yet. Add it to `pubspec.yaml` as a git
+dependency from the public mirror, pinned to the version Guard shows under
+Install > Flutter, then run `flutter pub get`:
+
+```yaml
+dependencies:
+  infaris_monitoring_flutter:
+    git:
+      url: https://github.com/InfarisHQ/monitoring-flutter.git
+      path: flutter
+      ref: v0.1.0
 ```
 
 Create the key in Guard: App Monitoring > your app > Install > Flutter. Use

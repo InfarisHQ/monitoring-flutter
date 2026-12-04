@@ -3,7 +3,7 @@ description: Guard by Infaris App Monitoring for Flutter (iOS, Android and web).
 version: 0.1.0
 homepage: https://www.infaris.com/guard
 repository: https://github.com/InfarisHQ/monorepo/tree/main/packages/monitoring-sdk/flutter
-documentation: https://docs.infaris.com
+documentation: https://docs.infaris.com/en/pulseguard/app-monitoring-flutter
 topics:
   - monitoring
   - crash-reporting
